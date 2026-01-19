@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Revista Digital: Capa Física</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f4f8;
+      color: #222;
+    }
+
+    header {
+      background: #003366;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 2rem;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    }
+
+    h2 {
+      color: #00509e;
+      border-bottom: 2px solid #00509e;
+      padding-bottom: .3rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    pre {
+      background: #eef2f6;
+      border: 1px dashed #00509e;
+      padding: 1rem;
+      overflow-x: auto;
+      font-size: 0.9rem;
+      line-height: 1.2;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: .8rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌐 Revista Digital: Explorando la Capa Física de las Redes</h1>
+  <p>Edición Estudiantil | Corte III | Actividad I</p>
+</header>
+
+<main>
+
+  <!-- MODELO DE CAPAS OSI -->
+  <section>
+    <h2>📚 Modelo de Capas OSI</h2>
+    <pre>
++---------------------------+
+| 7. Aplicación             |
++---------------------------+
+| 6. Presentación           |
++---------------------------+
+| 5. Sesión                 |
++---------------------------+
+| 4. Transporte             |
++---------------------------+
+| 3. Red                    |
++---------------------------+
+| 2. Enlace de Datos        |
++---------------------------+
+| 1. FISICA                 |  &lt;--
++---------------------------+
+    </pre>
+  </section>
+
+  <section>
+    <h2>📘 Introducción</h2>
+    <p>Bienvenidos a este viaje por la <strong>Capa Física</strong> del modelo OSI. Aquí aprenderás cómo se transmiten los bits, qué medios se utilizan y cómo se conectan los dispositivos en una red. ¡Vamos allá!</p>
+  </section>
+
+  <section>
+    <h2>⚙️ Funciones de la Capa Física</h2>
+    <ol>
+      <li>Transmitir bits de un punto a otro.</li>
+      <li>Definir el medio de transmisión (cobre, fibra, aire).</li>
+      <li>Establecer la señal eléctrica o óptica.</li>
+      <li>Controlar la sincronización entre emisor y receptor.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>🧱 Medios de Transmisión</h2>
+    <ul>
+      <li><strong>Guiados:</strong> Par trenzado, cable coaxial, fibra óptica.</li>
+      <li><strong>No guiados:</strong> Wi-Fi, Bluetooth, ondas de radio.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🔌 Conectores (Interfaz PHY)</h2>
+    <p>Ejemplos: RJ45 (Ethernet), SC/ST (Fibra óptica), USB (Redes locales).</p>
+  </section>
+
+  <section>
+    <h2>🖧 Topologías Físicas</h2>
+
+    <h3>Topología Bus</h3>
+    <pre>
+[Terminal]
+       |
+--------------------------------- (Cable Principal / Backbone)
+  |      |      |      |
+[PC 1] [PC 2] [PC 3] [PC 4]
+    </pre>
+
+    <h3>Topología Árbol</h3>
+    <pre>
+      [Concentrador / Raíz]
+             /     \
+            /       \
+     [Switch A]  [Switch B]
+       /   \        /   \
+   [PC 1] [PC 2][PC 3] [PC 4]
+    </pre>
+
+    <h3>Topología física de mi casa (Estrella)</h3>
+    <pre>
+         [ Internet / ISP ]
+                |
+         [ Router Wi-Fi ] (Centro de la Estrella)
+           /    |     \
+          /     |      \
+   (Cable LAN) (Wi-Fi) (Wi-Fi)
+       |         |         |
+    [Tu PC]  [Celular]  [TV Smart]
+    </pre>
+  </section>
+
+  <section>
+    <h2>📡 ¿Qué medio usa tu Wi-Fi?</h2>
+    <p><strong>Respuesta:</strong> Medio <strong>no guiado</strong> – <strong>ondas de radio</strong> (2.4 GHz o 5 GHz).</p>
+  </section>
+
+  <section>
+    <h2>🔄 Modos de Transmisión</h2>
+    <ul>
+<li><strong>Simplex:</strong> Una vía (ej. televisión).</li>
+<li><strong>Half-Duplex:</strong> Una vía a la vez (ej. walkie-talkie).</li>
+<li><strong>Full-Duplex:</strong> Ambas vías simultáneas (ej. teléfono móvil).</li>
+    </ul>
+</section>
+
+<section>
+    <h2>❓ Preguntas clave</h2>
+    <p><strong>¿En half-duplex pueden transmitir los dos equipos a la vez?</strong><br>No, solo uno puede transmitir a la vez.</p>
+    <p><strong>¿Los walkie-talkies qué modo usan?</strong><br><strong>Half-duplex</strong>, por eso dicen “¿Me escuchas? ¡Soltar el botón!”</p>
+  </section>
+
+  <section>
+    <h2>📚 Recursos recomendados</h2>
+    <ul>
+      <li><a href="https://www.pearson.com" target="_blank">Libro Interactivo: Redes de Computadoras – Tanenbaum</a></li>
+      <li><a href="https://www.youtube.com/watch?v=5xRTI8P1m5U" target="_blank">Video: Capa Física explicada en 10 min</a></li>
+      <li><a href="https://open.spotify.com" target="_blank">Podcast: “Redes para mortales” – Spotify</a></li>
+    </ul>
+  </section>
+
+
+  <section>
+    <h2>✅ Conclusión</h2>
+    <p>La Capa Física es la <strong>base de todo</strong>. Sin ella, no hay red. ¡Y tú ya sabes cómo funciona!</p>
+  </section>
+
+</main>
+
+<footer>
+UNEFA-Maracaibo  | 2026
+</footer>
+
+</body>
+</html>
